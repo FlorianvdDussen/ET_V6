@@ -1,0 +1,10380 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "2aa81171-a886-4b6a-9b82-b7c2a9bbffac")
+	(paper "A4")
+	(lib_symbols
+		(symbol "ET_V6_JLC_Symbol:0603CG331J500NT"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0603CG331J500NT"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/362304.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C190577"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C190577"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603CG331J500NT_0_1"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032) (xy -0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:0603WAF1001T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0603WAF1001T5E"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C21190"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C21190"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603WAF1001T5E_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:0603WAF1002T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0603WAF1002T5E"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C25804"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C25804"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603WAF1002T5E_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:0603WAF1003T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0603WAF1003T5E"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C25803"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C25803"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603WAF1003T5E_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:0603WAF9101T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0603WAF9101T5E"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C23260"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C23260"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603WAF9101T5E_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:0805W8F0000T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0805W8F0000T5E"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:R0805"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/142685.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C17477"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C17477"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0805W8F0000T5E_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:1206L110/16NR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at -1.016 4.064 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1206L110{slash}16NR"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:F1206"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200518/C553934_4CFF0660EAE88BF7A646763F248900C5.pdf"
+				(at -19.558 -7.366 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C7542961"
+				(at -0.762 -5.588 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C7542961"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "1206L110/16NR_0_1"
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.81 0.635)
+					(end 1.27 -0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy -1.27 -1.27) (xy -1.905 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1206L110/16NR_1_1"
+				(pin unspecified line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:AC0402DR-0731K6L"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AC0402DR-0731K6L"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:R0402"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/323315.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C226708"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C226708"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "AC0402DR-0731K6L_0_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:CC0603KRX7R9BB104"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CC0603KRX7R9BB104"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/362304.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C14663"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C14663"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CC0603KRX7R9BB104_0_1"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032) (xy -0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:CL05B104KB54PNC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CL05B104KB54PNC"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:C0402"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/15869.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C307331"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C307331"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CL05B104KB54PNC_0_1"
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -2.032) (xy 0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:CL10A106MA8NRNC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CL10A106MA8NRNC"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/362304.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C96446"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C96446"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CL10A106MA8NRNC_0_1"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032) (xy -0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:CL10B223KB8NNNC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C6"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CL10B223KB8NNNC"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/362304.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "22nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C21122"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value_shown" "22nF 50V X7R 0603"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(property "ki_keywords" "C21122"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CL10B223KB8NNNC_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:CL21A226MAYNNNE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CL21A226MAYNNNE"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:C0805"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/373011.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C602037"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C602037"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CL21A226MAYNNNE_0_1"
+				(polyline
+					(pts
+						(xy -0.508 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032) (xy -0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:FRM121WJR050TM"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FRM121WJR050TM"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:R1206"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/311874.html"
+				(at -2.286 0.127 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C7419998"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C7419998"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "FRM121WJR050TM_0_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:SMF5_0A_C151296"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0.254 3.048 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMF5_0A_C151296"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:SOD-123F_L2.8-W1.8-LS3.7-RD"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/60254.html"
+				(at -16.764 -7.112 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C151296"
+				(at -0.508 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C151296"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SMF5_0A_C151296_0_1"
+				(polyline
+					(pts
+						(xy -2.286 2.286) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.254 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.524) (xy -1.27 0) (xy 1.27 1.778) (xy 1.27 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SMF5_0A_C151296_1_1"
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ET_V6_JLC_Symbol:XGL4020-102MEC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L1"
+				(at 0.0001 -1.27 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "XGL4020-102MEC"
+				(at 1.778 2.032 0)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "ET_V6_JLC_Footprint:IND-SMD_L4.0-W4.0_XAL4030-332MEC"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://cn.bing.com/search?q=datasheet: XAL4030-332MEC"
+				(at -7.62 9.652 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C5357696"
+				(at -6.35 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "C5357696"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "XGL4020-102MEC_0_1"
+				(arc
+					(start -4.064 0)
+					(mid -3.683 0.381)
+					(end -3.302 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.302 0)
+					(mid -2.921 0.381)
+					(end -2.54 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.54 0)
+					(mid -2.159 0.381)
+					(end -1.778 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0)
+					(mid -1.397 0.381)
+					(end -1.016 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "XGL4020-102MEC_1_1"
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 180)
+					(length 1.016)
+					(name ""
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FAE-CONN:JST 2P- TMD - B2B-PH-K-S(LF)(SN)"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -4.318 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "B2B-PH-K-S(LF)(SN)"
+				(at -4.318 4.572 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+				(at 21.59 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 21.59 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "JST, Vertical mounted, MD"
+				(at 8.382 -53.594 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Distributor" "M-306-B2BPHKSLFSNPP "
+				(at 0.254 -55.372 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "MPN" "B2B-PH-K-S(LF)(SN) "
+				(at 21.59 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Pkg Type" "THT"
+				(at 21.59 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Price Distributor Cad" "0,114"
+				(at 0.254 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Temp Range" "-25°..+85°"
+				(at 0 -7.112 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Implementation" "FAE_LB"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "JST 2P- TMD - B2B-PH-K-S(LF)(SN)_1_1"
+				(rectangle
+					(start -3.81 2.54)
+					(end -1.27 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -2.54 -1.143)
+					(end -1.27 -1.397)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 1.397)
+					(end -2.54 1.143)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 2.54 1.27 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -1.27 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FAE-PWR:BUCK-BOOST - 3-36Vin - 0.8-22Vout - 4A  -TPS552872RYQR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -12.954 13.208 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "TPS552872RYQR"
+				(at -12.954 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "FAE-PWR:TPS552892QWRYQRQ1"
+				(at 21.59 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 21.59 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "BUCK-BOOST - 3-36Vin, 0.8-22Vout, 4A, 2.2MHz"
+				(at 1.778 -53.594 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Distributor" "M-595-TPS552872RYQR"
+				(at -10.414 -57.404 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "MPN" "TPS552872RYQR"
+				(at 21.59 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Pkg Type" "SMD"
+				(at 21.59 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Price Distributor Cad" "4"
+				(at -1.016 -56.134 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Temp Range" "-40°..+125°"
+				(at 0 -51.308 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Implementation" "FAE_LB"
+				(at 0.254 -49.022 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BUCK-BOOST - 3-36Vin - 0.8-22Vout - 4A  -TPS552872RYQR_0_1"
+				(pin power_in line
+					(at -20.32 7.62 0)
+					(length 7.62)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 2.54 0)
+					(length 7.62)
+					(name "BOOT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -20.32 -1.27 0)
+					(length 7.62)
+					(name "SW1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -20.32 -6.35 0)
+					(length 7.62)
+					(name "SW2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 -10.16 0)
+					(length 7.62)
+					(name "BOOT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -15.24 0)
+					(length 7.62)
+					(name "EN/UVLO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 -17.78 0)
+					(length 7.62)
+					(name "PG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -22.86 0)
+					(length 7.62)
+					(name "EXTVCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -27.94 0)
+					(length 7.62)
+					(name "DITH/SYNC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -33.02 0)
+					(length 7.62)
+					(name "FSW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 20.32 7.62 180)
+					(length 7.62)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 2.54 180)
+					(length 7.62)
+					(name "ISP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 0 180)
+					(length 7.62)
+					(name "ISN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 -6.35 180)
+					(length 7.62)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 -10.16 180)
+					(length 7.62)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 -15.24 180)
+					(length 7.62)
+					(name "COMP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 -20.32 180)
+					(length 7.62)
+					(name "MODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 -25.4 180)
+					(length 7.62)
+					(name "CDC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 20.32 -30.48 180)
+					(length 7.62)
+					(name "PGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 20.32 -33.02 180)
+					(length 7.62)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "BUCK-BOOST - 3-36Vin - 0.8-22Vout - 4A  -TPS552872RYQR_1_1"
+				(rectangle
+					(start -12.7 9.652)
+					(end 12.7 -34.798)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at -20.32 -20.32 0)
+					(length 7.62)
+					(name "~{CC}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FAE-RES:RS-0603-6K34 1/16W 0.5%"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at -1.778 -6.096 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "6.34k"
+				(at -1.778 3.556 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at 21.59 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 21.59 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "CHIP. RES 6K34 0603 1/16W 0.5%"
+				(at 8.382 -53.594 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Distributor" "M-754-RR0816P-6341D78H "
+				(at 0.254 -55.372 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "MPN" "RR0816P-6341-D-78H "
+				(at 21.59 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Pkg Type" "SMD"
+				(at 21.59 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Price Distributor Cad" ""
+				(at 0.254 -13.716 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Temp Range" "-°..+°"
+				(at -0.254 -12.954 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Implementation" "FAE_LB"
+				(at -1.016 -15.748 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "RS-0603-6K34 1/16W 0.5%_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RS-0603-6K34 1/16W 0.5%_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 251.46 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "03c88e42-6e9f-464d-ad0e-fe9237627551")
+	)
+	(junction
+		(at 219.71 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04930823-5a9f-4a27-b5a8-3da13db64ad4")
+	)
+	(junction
+		(at 124.46 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "086cf5fc-b6d1-43cb-81fc-bf484083875b")
+	)
+	(junction
+		(at 232.41 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ddb45d6-e04d-47a1-96ba-8fb77edae8ab")
+	)
+	(junction
+		(at 161.29 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "0f0cdbb4-cd9a-491a-9d33-aaf3a80576eb")
+	)
+	(junction
+		(at 148.59 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11c3cf11-0828-4493-874d-7197012da059")
+	)
+	(junction
+		(at 45.72 113.03)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "13f615a1-7b0f-45f8-8e82-755f1c1a588a")
+	)
+	(junction
+		(at 171.45 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f50ff26-4a9d-408f-a3a7-643a6e94ffcc")
+	)
+	(junction
+		(at 135.89 21.59)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "1f730a80-b6e3-402d-bfab-78932350dc82")
+	)
+	(junction
+		(at 264.16 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "202434b3-5b38-4ad8-a142-fc1737345ead")
+	)
+	(junction
+		(at 142.24 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2151ed1c-72b7-4442-88cf-7e365f19b98b")
+	)
+	(junction
+		(at 129.54 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "25549a7c-8a6d-4ea7-b0ac-969045c8f8e3")
+	)
+	(junction
+		(at 123.19 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "276353af-78b3-44ed-a2c2-cd056c266fc9")
+	)
+	(junction
+		(at 116.84 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bd22628-6f23-45dd-bb48-63aa8d8a2650")
+	)
+	(junction
+		(at 226.06 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "2cc6537f-e454-42fc-a4a2-28e0e8ef7275")
+	)
+	(junction
+		(at 110.49 153.67)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "31e2f879-f5e3-43b0-b767-fb1f5c1bbdae")
+	)
+	(junction
+		(at 148.59 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "356d5800-6300-4e68-a208-5167619deb7f")
+	)
+	(junction
+		(at 58.42 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "3772fd72-fd73-42b5-8d88-128b3a97a95e")
+	)
+	(junction
+		(at 213.36 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c7bd7d2-5c4b-43d4-aff0-2611c55f6230")
+	)
+	(junction
+		(at 116.84 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "3e7fa4a5-1ffa-4944-b2d0-0dca9cf8f26c")
+	)
+	(junction
+		(at 66.04 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "3f4a3ccf-cdb4-4a11-81a5-6ac2f324401a")
+	)
+	(junction
+		(at 173.99 113.03)
+		(diameter 0)
+		(color 255 153 0 1)
+		(uuid "4055b883-f623-4035-bf7a-961e6e8aa560")
+	)
+	(junction
+		(at 154.94 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42207ff4-be44-4d61-8dd3-758970e3184d")
+	)
+	(junction
+		(at 161.29 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "45961dd9-03a9-4104-bb2e-78754e3cac37")
+	)
+	(junction
+		(at 207.01 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47d0aa4f-b917-4694-af07-bdfb94c683ef")
+	)
+	(junction
+		(at 27.94 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "4ca2b6d5-17b8-47bf-9db2-94733f14379b")
+	)
+	(junction
+		(at 238.76 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "567aabc6-8190-4a72-895b-c21d43e3ba6b")
+	)
+	(junction
+		(at 27.94 113.03)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "585e295a-d840-42cf-b588-0d1dfe310734")
+	)
+	(junction
+		(at 213.36 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "5b7927cd-e3d9-4b37-86ff-080d22ede310")
+	)
+	(junction
+		(at 173.99 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65a152e6-1ba1-48d2-a597-ddead5e055f1")
+	)
+	(junction
+		(at 130.81 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "664aae21-1d60-4f46-9f9d-8f2862fd955f")
+	)
+	(junction
+		(at 40.64 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "682dd99a-97b8-4bf7-a004-2f2709486a3e")
+	)
+	(junction
+		(at 40.64 113.03)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "6de2ca0c-d6f5-4895-8247-100ce978d877")
+	)
+	(junction
+		(at 154.94 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "713b2395-8b47-4c8c-98c6-9d8ac98d1b88")
+	)
+	(junction
+		(at 64.77 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "721f6d7c-f17c-4a2b-a6c4-622728c8fa3c")
+	)
+	(junction
+		(at 34.29 113.03)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "73ac1f2e-5dff-4a28-b650-41b7d52bb212")
+	)
+	(junction
+		(at 124.46 21.59)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "7a62914e-bd66-4d5b-937c-2dad37997645")
+	)
+	(junction
+		(at 200.66 62.23)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "81e39167-7522-47f2-b20d-06e7e75a9f8a")
+	)
+	(junction
+		(at 200.66 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "865892f3-ba19-4d69-8ac7-1517d4ed8040")
+	)
+	(junction
+		(at 142.24 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "8ac751a9-7756-4679-88a2-ed6016f7c6c6")
+	)
+	(junction
+		(at 219.71 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "97f0ddb4-028e-41b0-9827-e4181b832a52")
+	)
+	(junction
+		(at 129.54 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af9c8090-0d2c-49ea-896c-a0944d8bb984")
+	)
+	(junction
+		(at 39.37 44.45)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "b2f57853-f281-431d-9d55-80b0704c469a")
+	)
+	(junction
+		(at 118.11 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "b5bf218c-4cd4-4aa9-86a5-8e620b446a41")
+	)
+	(junction
+		(at 148.59 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "b86771fb-d3d9-4c9f-a9bd-c1138ade2540")
+	)
+	(junction
+		(at 232.41 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "be3a611f-87c3-4837-9306-074ddbdd1719")
+	)
+	(junction
+		(at 264.16 21.59)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "bf642ca3-3c57-4096-84cc-234c5b86b66c")
+	)
+	(junction
+		(at 156.21 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "c071fa85-ded0-4665-b502-4c5f2d44f77e")
+	)
+	(junction
+		(at 130.81 21.59)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "c3e76901-6a22-4ff0-af4a-f68edba8affd")
+	)
+	(junction
+		(at 238.76 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "c497e2a7-314e-4f98-9b1e-cfb9327466c9")
+	)
+	(junction
+		(at 118.11 21.59)
+		(diameter 0)
+		(color 0 0 255 1)
+		(uuid "c5914ec5-25ba-4f97-a6d4-5e731a9bf5cb")
+	)
+	(junction
+		(at 207.01 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "c6461f70-832b-4769-b417-9c19c20f8eac")
+	)
+	(junction
+		(at 154.94 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6eb0b08-8513-4a0c-a3ba-b98fa673b3b2")
+	)
+	(junction
+		(at 64.77 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c79fead4-2817-4a5b-a924-c2edff362fa4")
+	)
+	(junction
+		(at 60.96 29.21)
+		(diameter 0)
+		(color 0 19 255 1)
+		(uuid "c79febdd-ddd6-4830-945a-e353e715358b")
+	)
+	(junction
+		(at 261.62 21.59)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "ce973e36-4c16-490b-b4c6-aae519195a58")
+	)
+	(junction
+		(at 34.29 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "cf5f778d-b67b-4b68-baa5-c2d70ce89f07")
+	)
+	(junction
+		(at 135.89 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "d036c51d-a91f-4048-94bf-a745be9cd715")
+	)
+	(junction
+		(at 245.11 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da54891b-062f-4035-a17c-2ef95ff89392")
+	)
+	(junction
+		(at 154.94 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "ddb7f464-dd53-4de6-b317-fe54a9cc0538")
+	)
+	(junction
+		(at 110.49 180.34)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "df1a69c2-ef5b-4525-b213-e12cfdec845f")
+	)
+	(junction
+		(at 123.19 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1de676d-5269-4cd0-8f78-29393d96448a")
+	)
+	(junction
+		(at 251.46 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e417590a-6ac5-4b5e-84cc-56c0d6fc840d")
+	)
+	(junction
+		(at 245.11 88.9)
+		(diameter 0)
+		(color 0 0 0 1)
+		(uuid "f7a83549-95ce-499b-b03c-26a33cf0f652")
+	)
+	(no_connect
+		(at 68.58 140.97)
+		(uuid "19b3fbb8-b955-4b1d-bae8-74986a82ed8c")
+	)
+	(no_connect
+		(at 199.39 54.61)
+		(uuid "2b9a5b87-275e-4e94-846d-0bfc189f35a8")
+	)
+	(no_connect
+		(at 158.75 52.07)
+		(uuid "49a1fb27-8f14-4e68-bb1f-3224eefcc4e8")
+	)
+	(no_connect
+		(at 68.58 138.43)
+		(uuid "954cc8f5-2057-4ee4-9b5a-0aba73c14d20")
+	)
+	(no_connect
+		(at 109.22 146.05)
+		(uuid "b51c1e9e-f526-4eb3-a625-4d879c6957a4")
+	)
+	(no_connect
+		(at 68.58 143.51)
+		(uuid "d53de56b-3e0b-49c7-93ef-23d70a6f87be")
+	)
+	(no_connect
+		(at 158.75 49.53)
+		(uuid "d5e2db57-bb11-4c93-8f19-7b1a35efbc29")
+	)
+	(no_connect
+		(at 158.75 46.99)
+		(uuid "e8d9dc85-b8e5-454c-9e12-ebbc39299009")
+	)
+	(wire
+		(pts
+			(xy 118.11 21.59) (xy 124.46 21.59)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "00325724-7877-4202-aa40-4cbb3e7d96df")
+	)
+	(wire
+		(pts
+			(xy 157.48 26.67) (xy 158.75 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0178f629-5bbb-4f18-bfca-176896fc3324")
+	)
+	(wire
+		(pts
+			(xy 245.11 88.9) (xy 251.46 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "07ac4f7b-12b3-4a44-931d-ceed08bafc6d")
+	)
+	(wire
+		(pts
+			(xy 129.54 135.89) (xy 129.54 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07b126e4-8cf9-442a-a3b2-fac37ab8490f")
+	)
+	(wire
+		(pts
+			(xy 109.22 127) (xy 167.64 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08154876-2135-4b70-8e86-01b4625c35bb")
+	)
+	(wire
+		(pts
+			(xy 124.46 88.9) (xy 130.81 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "09ea21dc-2a43-4a16-878f-1f0c303ab377")
+	)
+	(wire
+		(pts
+			(xy 27.94 113.03) (xy 27.94 133.35)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "1073b45c-7bae-4bdf-9b54-644b50867ce1")
+	)
+	(wire
+		(pts
+			(xy 34.29 143.51) (xy 34.29 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "107efc75-07d3-4891-95aa-3987ff654c7a")
+	)
+	(wire
+		(pts
+			(xy 110.49 21.59) (xy 118.11 21.59)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "14deb38a-416c-478c-9d72-f548aaf01224")
+	)
+	(wire
+		(pts
+			(xy 57.15 118.11) (xy 52.07 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "179d1062-a5f5-4dc0-8b30-653471d2450b")
+	)
+	(wire
+		(pts
+			(xy 124.46 21.59) (xy 124.46 41.91)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "18e37723-2874-4065-bdae-2514e6ed7ae9")
+	)
+	(wire
+		(pts
+			(xy 199.39 49.53) (xy 213.36 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18f7570f-f25f-4c23-9dcd-739af1a2d379")
+	)
+	(wire
+		(pts
+			(xy 27.94 143.51) (xy 27.94 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "1b52468f-ebbd-4e5d-a81b-5b1f153408c2")
+	)
+	(wire
+		(pts
+			(xy 219.71 44.45) (xy 219.71 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d23fb70-2847-49c7-a073-8942ce41a69c")
+	)
+	(wire
+		(pts
+			(xy 154.94 180.34) (xy 154.94 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "1d3ab53b-5e45-49cd-8f9c-a90ad13a3030")
+	)
+	(wire
+		(pts
+			(xy 27.94 113.03) (xy 34.29 113.03)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "1e84b2e6-5a56-4e54-997f-8f3d81aa1b88")
+	)
+	(wire
+		(pts
+			(xy 251.46 88.9) (xy 251.46 82.55)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "1ebb30c2-802e-4880-89d6-d6bfd5c6b626")
+	)
+	(wire
+		(pts
+			(xy 199.39 29.21) (xy 261.62 29.21)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "2021bc5f-67f5-48c9-8e1d-5225cb8e4d36")
+	)
+	(wire
+		(pts
+			(xy 58.42 148.59) (xy 68.58 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "242eb61d-42a2-49c8-8965-fe897beeed49")
+	)
+	(wire
+		(pts
+			(xy 219.71 88.9) (xy 219.71 82.55)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "2549ba22-b2b0-49ad-9288-476c6b183ccf")
+	)
+	(wire
+		(pts
+			(xy 200.66 59.69) (xy 200.66 62.23)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "25718dd3-298a-435f-a222-36f3fd4cf8c5")
+	)
+	(wire
+		(pts
+			(xy 60.96 41.91) (xy 60.96 44.45)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "260d20fb-4041-426c-aa18-b611b810cf47")
+	)
+	(wire
+		(pts
+			(xy 199.39 62.23) (xy 200.66 62.23)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "26f74234-4b4f-42b0-b103-13eebe0ee6db")
+	)
+	(wire
+		(pts
+			(xy 142.24 26.67) (xy 142.24 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "278cb5a6-25fe-438e-b65b-a304ddb165e2")
+	)
+	(wire
+		(pts
+			(xy 135.89 21.59) (xy 135.89 27.94)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "2874f998-e366-4b46-86f0-68a65ffca34a")
+	)
+	(wire
+		(pts
+			(xy 161.29 180.34) (xy 161.29 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "2ae85cbe-4126-47a6-bbee-eaab6a2d265b")
+	)
+	(wire
+		(pts
+			(xy 238.76 88.9) (xy 245.11 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "2b5ff87d-ada2-4d51-8c77-2ecba466b963")
+	)
+	(wire
+		(pts
+			(xy 171.45 120.65) (xy 171.45 113.03)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "2b89b3e4-6221-44c6-9a75-8fe66af4fb08")
+	)
+	(wire
+		(pts
+			(xy 173.99 113.03) (xy 185.42 113.03)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "2be88090-a005-4347-9d7a-a4ab00a51d2c")
+	)
+	(wire
+		(pts
+			(xy 110.49 151.13) (xy 110.49 153.67)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "2e196285-be9f-4159-88d3-97c9f10db9ab")
+	)
+	(wire
+		(pts
+			(xy 135.89 180.34) (xy 142.24 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "2e5d6cc2-afed-4620-9eef-a30a6bb71db7")
+	)
+	(wire
+		(pts
+			(xy 257.81 41.91) (xy 264.16 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e7e7796-eeeb-44a0-aa8e-08e7be6b23a0")
+	)
+	(wire
+		(pts
+			(xy 118.11 21.59) (xy 118.11 41.91)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "2f10137b-eec3-4890-a992-71a72c16b1f7")
+	)
+	(wire
+		(pts
+			(xy 58.42 167.64) (xy 58.42 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f171e43-7ee1-4131-a4ca-39dcd10a28b2")
+	)
+	(wire
+		(pts
+			(xy 213.36 88.9) (xy 219.71 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "3072ac96-07c2-49e6-a3a8-b70f2e66e7fd")
+	)
+	(wire
+		(pts
+			(xy 40.64 113.03) (xy 45.72 113.03)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "327ba8cc-b876-4642-8123-b3edbd20d89b")
+	)
+	(wire
+		(pts
+			(xy 173.99 133.35) (xy 173.99 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "331f3da2-8a2a-43ca-b95a-6f6d9bd7df33")
+	)
+	(wire
+		(pts
+			(xy 35.56 29.21) (xy 44.45 29.21)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "335e0dd9-eb47-45d6-9b13-af890cb6cc41")
+	)
+	(wire
+		(pts
+			(xy 130.81 88.9) (xy 148.59 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "337080b7-714f-4d75-b64b-cc9d8238ce2f")
+	)
+	(wire
+		(pts
+			(xy 123.19 130.81) (xy 116.84 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33bcbe93-4f7c-4f62-b3fd-2e3ba002039f")
+	)
+	(wire
+		(pts
+			(xy 52.07 118.11) (xy 52.07 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34c84860-9a9f-48a0-a4aa-0ebce46d0e46")
+	)
+	(wire
+		(pts
+			(xy 199.39 39.37) (xy 207.01 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "379ec8f4-d4d0-43a3-b6d5-5e835ea8eaf7")
+	)
+	(wire
+		(pts
+			(xy 34.29 113.03) (xy 34.29 133.35)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "3918963b-c23c-494c-bbb0-fa74f7066999")
+	)
+	(wire
+		(pts
+			(xy 45.72 113.03) (xy 45.72 119.38)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "39cd4a50-d094-4aa3-9df5-f909542c7e62")
+	)
+	(wire
+		(pts
+			(xy 110.49 153.67) (xy 110.49 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "3a1ae775-56fc-4cdf-9dda-9fb0514a70a4")
+	)
+	(wire
+		(pts
+			(xy 124.46 52.07) (xy 124.46 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "3a4af404-ebe5-4839-88ac-490bbfe0d346")
+	)
+	(wire
+		(pts
+			(xy 199.39 44.45) (xy 219.71 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c98427a-62ab-49cc-aad0-4c613e2294b5")
+	)
+	(wire
+		(pts
+			(xy 40.64 180.34) (xy 58.42 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "3dc7bc6d-b1ac-4574-bf77-b5fe14aba1cb")
+	)
+	(wire
+		(pts
+			(xy 251.46 72.39) (xy 251.46 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f8e2272-6591-4261-a996-bfac6877317e")
+	)
+	(wire
+		(pts
+			(xy 200.66 88.9) (xy 207.01 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "3fabbd68-79ac-42bb-a2f0-b6ee6898def3")
+	)
+	(wire
+		(pts
+			(xy 116.84 180.34) (xy 123.19 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "3ffff991-7c95-4df5-bae8-01aba7dbf674")
+	)
+	(wire
+		(pts
+			(xy 161.29 163.83) (xy 161.29 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400f5c2f-c6d9-4d32-8070-1d954d3c9bd4")
+	)
+	(wire
+		(pts
+			(xy 135.89 157.48) (xy 135.89 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4036c9cb-21da-45db-b43c-8ce17341d212")
+	)
+	(wire
+		(pts
+			(xy 148.59 88.9) (xy 156.21 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "4130ee73-d92c-4f01-9ebe-6e0d324aed9f")
+	)
+	(wire
+		(pts
+			(xy 148.59 180.34) (xy 148.59 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "4131c004-4a3c-4e5d-ae88-6130a9131c24")
+	)
+	(wire
+		(pts
+			(xy 154.94 180.34) (xy 161.29 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "41400da9-f355-4d9e-a71d-00952cf9d9b3")
+	)
+	(wire
+		(pts
+			(xy 123.19 140.97) (xy 123.19 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4287c739-6054-49a4-b983-bfd917940d26")
+	)
+	(wire
+		(pts
+			(xy 116.84 180.34) (xy 116.84 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "42f7c643-f319-4577-80ba-d840dfe75807")
+	)
+	(wire
+		(pts
+			(xy 109.22 140.97) (xy 123.19 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44824fff-322f-4168-91f1-dc770782f203")
+	)
+	(wire
+		(pts
+			(xy 245.11 21.59) (xy 251.46 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46c0c63e-1c14-4497-af10-f5979ee7a604")
+	)
+	(wire
+		(pts
+			(xy 45.72 129.54) (xy 45.72 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46f35630-1215-4aff-adad-a0bf149f74c0")
+	)
+	(wire
+		(pts
+			(xy 148.59 180.34) (xy 154.94 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "49332ade-90f1-4b9a-b92d-ab8a3769b56b")
+	)
+	(wire
+		(pts
+			(xy 238.76 21.59) (xy 245.11 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e4b666a-1d56-45c7-a55a-bc47e3c84c71")
+	)
+	(wire
+		(pts
+			(xy 118.11 95.25) (xy 118.11 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "4eb0e05b-089e-4c26-9f7c-73fe58c50f28")
+	)
+	(wire
+		(pts
+			(xy 116.84 130.81) (xy 116.84 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5035d3cc-8b38-40bf-a352-5fc756f83df2")
+	)
+	(wire
+		(pts
+			(xy 199.39 35.56) (xy 257.81 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "503fff5e-8f8e-4c0b-b198-b5b02cd78148")
+	)
+	(wire
+		(pts
+			(xy 161.29 180.34) (xy 173.99 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "5163885e-847d-4e26-8d75-21eaab7cf474")
+	)
+	(wire
+		(pts
+			(xy 57.15 130.81) (xy 52.07 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "522bd729-fe61-478a-affe-e1c57e5b967a")
+	)
+	(wire
+		(pts
+			(xy 109.22 130.81) (xy 116.84 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54812fa0-1484-4d51-8f50-353c769d0b0e")
+	)
+	(wire
+		(pts
+			(xy 226.06 44.45) (xy 219.71 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54e58161-8949-4016-b87d-68d757c32ed2")
+	)
+	(wire
+		(pts
+			(xy 142.24 39.37) (xy 142.24 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56e9c8e5-91d5-4f8c-8a33-c712eb23be00")
+	)
+	(wire
+		(pts
+			(xy 135.89 21.59) (xy 158.75 21.59)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "573c40b8-e3a0-4357-b2b0-bb51754fc3b4")
+	)
+	(wire
+		(pts
+			(xy 67.31 118.11) (xy 68.58 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58eeda47-4926-4397-9390-d2733c8ffac9")
+	)
+	(wire
+		(pts
+			(xy 34.29 113.03) (xy 40.64 113.03)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "5b3c7207-d1ac-48ac-8bf6-7b0bcdb25da6")
+	)
+	(wire
+		(pts
+			(xy 129.54 180.34) (xy 129.54 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "5d5ae81d-a7a3-4760-af46-b59bde59d698")
+	)
+	(wire
+		(pts
+			(xy 40.64 113.03) (xy 40.64 133.35)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "6041b84f-ba1c-4e5d-9852-38b64abbe886")
+	)
+	(wire
+		(pts
+			(xy 135.89 44.45) (xy 158.75 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "613aa2c0-e6f4-426c-b993-3e5fbe1e0b5f")
+	)
+	(wire
+		(pts
+			(xy 251.46 88.9) (xy 264.16 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "62f9a632-2ac1-4ef7-8a17-bb99e56d435f")
+	)
+	(wire
+		(pts
+			(xy 207.01 88.9) (xy 207.01 82.55)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "64d74b35-19ee-4c6f-a661-8f33d497c72f")
+	)
+	(wire
+		(pts
+			(xy 39.37 31.75) (xy 35.56 31.75)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "654f3560-2528-4a3d-ac12-7fb871a73b74")
+	)
+	(wire
+		(pts
+			(xy 109.22 135.89) (xy 129.54 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67e88169-9e53-4606-802d-74e047bf1ccc")
+	)
+	(wire
+		(pts
+			(xy 226.06 62.23) (xy 226.06 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6817b12b-19c7-420e-8da7-2aa6f4a9abc7")
+	)
+	(wire
+		(pts
+			(xy 154.94 113.03) (xy 161.29 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "682e6568-6ac4-4073-8991-5cc1f6692071")
+	)
+	(wire
+		(pts
+			(xy 142.24 35.56) (xy 154.94 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "684467e8-ee23-4063-9bfb-551b36e72af5")
+	)
+	(wire
+		(pts
+			(xy 232.41 88.9) (xy 232.41 82.55)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "69d19df1-1931-4fdb-a750-1f5889f95d36")
+	)
+	(wire
+		(pts
+			(xy 232.41 72.39) (xy 232.41 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bda260b-1059-4613-982b-b7fed63164c5")
+	)
+	(wire
+		(pts
+			(xy 123.19 163.83) (xy 123.19 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bf00d93-6133-4a33-8a28-f44fead53eba")
+	)
+	(wire
+		(pts
+			(xy 147.32 26.67) (xy 142.24 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c472e0a-3d76-4b27-94b2-43aaa142e32a")
+	)
+	(wire
+		(pts
+			(xy 110.49 180.34) (xy 116.84 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "6c5370c4-035c-4774-91e3-e432fb2b4ce8")
+	)
+	(wire
+		(pts
+			(xy 156.21 86.36) (xy 156.21 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "710d7573-7605-4c5b-a0b6-f6a9050b7e4e")
+	)
+	(wire
+		(pts
+			(xy 238.76 88.9) (xy 238.76 82.55)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "710f5af2-d0a1-45d6-9c4c-0e4cdde00f97")
+	)
+	(wire
+		(pts
+			(xy 156.21 88.9) (xy 200.66 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "728b9c9c-7fd2-46b2-b562-a8c7d71b82bd")
+	)
+	(wire
+		(pts
+			(xy 135.89 180.34) (xy 135.89 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "73af1436-0d38-4c59-a2aa-b2c10607d726")
+	)
+	(wire
+		(pts
+			(xy 200.66 62.23) (xy 200.66 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "73ccec8f-3a19-48a7-8731-21a317e9ce83")
+	)
+	(wire
+		(pts
+			(xy 60.96 29.21) (xy 60.96 31.75)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 32 255 1)
+		)
+		(uuid "7514b5b4-710a-427a-a6c5-1bed10f1fdc4")
+	)
+	(wire
+		(pts
+			(xy 147.32 39.37) (xy 142.24 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75c4d3ce-d807-4359-8d50-afeb53431b29")
+	)
+	(wire
+		(pts
+			(xy 135.89 135.89) (xy 135.89 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7731fcf2-d4c3-4bad-8ba6-693f00e854ef")
+	)
+	(wire
+		(pts
+			(xy 27.94 186.69) (xy 27.94 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "77674f2f-0a4f-49c1-bbb4-c12ff00c4847")
+	)
+	(wire
+		(pts
+			(xy 173.99 130.81) (xy 173.99 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77ff0e44-e2f2-47af-b66c-7f428b60827c")
+	)
+	(wire
+		(pts
+			(xy 264.16 21.59) (xy 264.16 29.21)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "78261146-8cf5-4d32-81c2-98ccf46f7050")
+	)
+	(wire
+		(pts
+			(xy 110.49 151.13) (xy 109.22 151.13)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "791d615c-2d85-471e-bad9-f7c4c53a2f17")
+	)
+	(wire
+		(pts
+			(xy 135.89 38.1) (xy 135.89 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79de2d90-0247-43bc-92f4-ed8f863b1ce4")
+	)
+	(wire
+		(pts
+			(xy 124.46 21.59) (xy 130.81 21.59)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "79f6b35f-1092-41a1-be26-b689a860b64b")
+	)
+	(wire
+		(pts
+			(xy 20.32 113.03) (xy 27.94 113.03)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "7b69fcce-06e8-4d58-8864-37eb1363810b")
+	)
+	(wire
+		(pts
+			(xy 148.59 86.36) (xy 148.59 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "7c3500c9-69d6-48ca-b99a-2c763e1ea245")
+	)
+	(wire
+		(pts
+			(xy 148.59 113.03) (xy 148.59 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e27ac78-47d7-43e5-9725-52675cfc2823")
+	)
+	(wire
+		(pts
+			(xy 135.89 135.89) (xy 129.54 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e34d902-47be-44f8-9949-f9dd5cd050f0")
+	)
+	(wire
+		(pts
+			(xy 109.22 120.65) (xy 171.45 120.65)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "7e9b26a5-d296-4562-b2eb-54bf6132f62a")
+	)
+	(wire
+		(pts
+			(xy 142.24 113.03) (xy 148.59 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f48e22c-a492-40c6-bdf5-ee312d73a66d")
+	)
+	(wire
+		(pts
+			(xy 40.64 143.51) (xy 40.64 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "811e7e5b-4e18-4ed1-9513-0d682f1af2ee")
+	)
+	(wire
+		(pts
+			(xy 34.29 180.34) (xy 40.64 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "89bd2c29-711b-43e0-ac08-503c9e14badc")
+	)
+	(wire
+		(pts
+			(xy 142.24 163.83) (xy 142.24 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a2fada6-cffd-43df-b34c-ecf492ce29ea")
+	)
+	(wire
+		(pts
+			(xy 264.16 39.37) (xy 264.16 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b0e56ec-e57f-4bcb-8270-0a9de9d444fa")
+	)
+	(wire
+		(pts
+			(xy 213.36 39.37) (xy 207.01 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f16328b-e843-4740-acfa-a94a2874578e")
+	)
+	(wire
+		(pts
+			(xy 66.04 167.64) (xy 66.04 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91a29fdb-9b66-458e-aa76-d2f23d78981f")
+	)
+	(wire
+		(pts
+			(xy 67.31 130.81) (xy 68.58 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "939058b7-d1a0-4ded-9203-f91af57d5f75")
+	)
+	(wire
+		(pts
+			(xy 130.81 21.59) (xy 130.81 41.91)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "93a7abeb-eaad-47d6-b719-aae85b9437a6")
+	)
+	(wire
+		(pts
+			(xy 213.36 72.39) (xy 213.36 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "952d24f0-d671-43db-9f2f-27ee3d4903b6")
+	)
+	(wire
+		(pts
+			(xy 39.37 44.45) (xy 39.37 31.75)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "958be2fe-bff5-430c-8117-b8af668c16a9")
+	)
+	(wire
+		(pts
+			(xy 66.04 180.34) (xy 110.49 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "9602a2e1-e4cb-4422-89db-5184ebc63900")
+	)
+	(wire
+		(pts
+			(xy 154.94 163.83) (xy 154.94 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96612960-b9d5-4a8f-b13f-522f2c057c62")
+	)
+	(wire
+		(pts
+			(xy 226.06 88.9) (xy 226.06 82.55)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "970dfe78-e2f2-4fa4-b5e2-86c769f06539")
+	)
+	(wire
+		(pts
+			(xy 57.15 29.21) (xy 60.96 29.21)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 32 255 1)
+		)
+		(uuid "9800995c-5eb0-4710-b6bd-e28e61d5a51f")
+	)
+	(wire
+		(pts
+			(xy 173.99 113.03) (xy 173.99 120.65)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "9bce8873-1de8-4b28-922d-9cc608ab7efb")
+	)
+	(wire
+		(pts
+			(xy 207.01 88.9) (xy 213.36 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "9dcfff9b-d22f-4121-a3dd-d661a07b8ab6")
+	)
+	(wire
+		(pts
+			(xy 156.21 76.2) (xy 156.21 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f4e73fb-25dc-487d-b81f-b8985b32c862")
+	)
+	(wire
+		(pts
+			(xy 148.59 76.2) (xy 148.59 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1e3bd3b-5fcd-4959-89c2-99b62017e07a")
+	)
+	(wire
+		(pts
+			(xy 52.07 130.81) (xy 52.07 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a236847f-3379-4fc5-aefb-acccfb316252")
+	)
+	(wire
+		(pts
+			(xy 45.72 113.03) (xy 68.58 113.03)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "a7ab4fb8-05ac-4fe2-b712-9ab43eaa2439")
+	)
+	(wire
+		(pts
+			(xy 123.19 180.34) (xy 129.54 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "a82966ad-9254-4a27-8d7b-a42f00462189")
+	)
+	(wire
+		(pts
+			(xy 118.11 88.9) (xy 124.46 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "aba3dc07-806a-4be3-bd76-25b4eb49d196")
+	)
+	(wire
+		(pts
+			(xy 167.64 127) (xy 167.64 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acdda26b-78af-4ddf-b804-1e3fb7ee82cd")
+	)
+	(wire
+		(pts
+			(xy 226.06 44.45) (xy 226.06 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d15322-332b-4423-91d9-a3ec6dc28073")
+	)
+	(wire
+		(pts
+			(xy 213.36 49.53) (xy 213.36 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1b13f17-b218-42a0-a34a-a65de64ea980")
+	)
+	(wire
+		(pts
+			(xy 232.41 88.9) (xy 238.76 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "b409df99-52bf-4612-9ce0-31e9c322099d")
+	)
+	(wire
+		(pts
+			(xy 157.48 39.37) (xy 158.75 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b475fe7a-f3af-4d7d-bacc-7ba657b6abc2")
+	)
+	(wire
+		(pts
+			(xy 130.81 52.07) (xy 130.81 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "b5f162ff-e304-4bac-8b24-182c0bcfd303")
+	)
+	(wire
+		(pts
+			(xy 171.45 113.03) (xy 173.99 113.03)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "b7384ad9-6c41-4a6c-95b3-4c9ff90d5374")
+	)
+	(wire
+		(pts
+			(xy 129.54 180.34) (xy 135.89 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "b73b5f9f-930f-46fa-94c4-1cfe6cfb7958")
+	)
+	(wire
+		(pts
+			(xy 142.24 30.48) (xy 154.94 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7be7d21-6706-4a02-bb52-d045d3961827")
+	)
+	(wire
+		(pts
+			(xy 52.07 121.92) (xy 64.77 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b87a74b6-18a7-4de6-b841-397baac2dd0a")
+	)
+	(wire
+		(pts
+			(xy 66.04 153.67) (xy 68.58 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb6cd124-9f0e-445a-82a6-c2e8514ca45c")
+	)
+	(wire
+		(pts
+			(xy 142.24 180.34) (xy 142.24 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "bcbb674e-db7a-45bd-9b3b-7669acafa5d3")
+	)
+	(wire
+		(pts
+			(xy 64.77 121.92) (xy 68.58 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd929fed-b587-46fe-b41d-7e2ab4c17394")
+	)
+	(wire
+		(pts
+			(xy 156.21 62.23) (xy 158.75 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf58735c-16d0-4ec1-aeea-270102524ca0")
+	)
+	(wire
+		(pts
+			(xy 66.04 177.8) (xy 66.04 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "c095a4f9-0da7-41c8-9229-249ed0233d84")
+	)
+	(wire
+		(pts
+			(xy 58.42 180.34) (xy 66.04 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "c418db89-e116-4692-a0bb-ff72b32ef8bd")
+	)
+	(wire
+		(pts
+			(xy 60.96 29.21) (xy 80.01 29.21)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 32 255 1)
+		)
+		(uuid "c42ed329-ff4d-4cea-8aa8-f21ec27a6cff")
+	)
+	(wire
+		(pts
+			(xy 45.72 135.89) (xy 68.58 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c669f80b-11b9-4e6a-aa94-0c64b656e8f1")
+	)
+	(wire
+		(pts
+			(xy 39.37 44.45) (xy 39.37 49.53)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "c692d3af-a214-48f5-8cf0-842d4afcbd10")
+	)
+	(wire
+		(pts
+			(xy 142.24 180.34) (xy 148.59 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "c7b1061e-9d67-4504-8430-891c9760302c")
+	)
+	(wire
+		(pts
+			(xy 264.16 41.91) (xy 264.16 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9c5fd99-47f0-4cec-a66c-c27c8eebe3d2")
+	)
+	(wire
+		(pts
+			(xy 154.94 35.56) (xy 158.75 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce60c944-a7f6-411a-97c1-20664eeab14a")
+	)
+	(wire
+		(pts
+			(xy 60.96 44.45) (xy 39.37 44.45)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "d332295b-12e4-4cc0-9298-0877070f5f53")
+	)
+	(wire
+		(pts
+			(xy 109.22 153.67) (xy 110.49 153.67)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "d3cef107-17a3-4314-b78c-e57fe7e51376")
+	)
+	(wire
+		(pts
+			(xy 261.62 21.59) (xy 264.16 21.59)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "d6d7f740-89a3-4507-928c-bfb83e009082")
+	)
+	(wire
+		(pts
+			(xy 173.99 162.56) (xy 173.99 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "da8116a5-1a78-4998-8c24-8b979e1c322e")
+	)
+	(wire
+		(pts
+			(xy 52.07 127) (xy 64.77 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db2932d7-f7d4-4f54-bcc3-0f6155147cf1")
+	)
+	(wire
+		(pts
+			(xy 154.94 30.48) (xy 158.75 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dba163e5-a0b9-4411-ad76-87dfd555fc1d")
+	)
+	(wire
+		(pts
+			(xy 213.36 88.9) (xy 213.36 82.55)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "ddb12aa1-6ad5-45d6-a563-529e5bdb3a77")
+	)
+	(wire
+		(pts
+			(xy 27.94 180.34) (xy 34.29 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "ddd3be3b-14a1-41a1-abd1-7a42818db52a")
+	)
+	(wire
+		(pts
+			(xy 200.66 59.69) (xy 199.39 59.69)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "df446629-0c0e-4115-8245-1e1c2ae1d429")
+	)
+	(wire
+		(pts
+			(xy 232.41 21.59) (xy 238.76 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e09d280f-c95c-40e9-91a6-043be20e926d")
+	)
+	(wire
+		(pts
+			(xy 245.11 88.9) (xy 245.11 82.55)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "e3048ba5-8321-4b35-a0f7-ac441161073e")
+	)
+	(wire
+		(pts
+			(xy 257.81 35.56) (xy 257.81 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e31fdca1-be51-4b6d-a19d-645b0cf5e025")
+	)
+	(wire
+		(pts
+			(xy 58.42 177.8) (xy 58.42 180.34)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "e466de88-6f19-4df2-b8ee-2b49d7e52887")
+	)
+	(wire
+		(pts
+			(xy 238.76 21.59) (xy 238.76 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6c17fd8-491e-40c9-83e9-d355101bc6a0")
+	)
+	(wire
+		(pts
+			(xy 130.81 21.59) (xy 135.89 21.59)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 59 255 1)
+		)
+		(uuid "e8e4864d-99d6-411f-a0a4-421c82d525bd")
+	)
+	(wire
+		(pts
+			(xy 199.39 21.59) (xy 232.41 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec117190-a4a1-457b-94f9-8b5c628f94fc")
+	)
+	(wire
+		(pts
+			(xy 173.99 147.32) (xy 173.99 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eda14401-ad97-4ec2-92d5-1a5a4c4c4787")
+	)
+	(wire
+		(pts
+			(xy 64.77 127) (xy 68.58 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eddbb679-a1c0-4aa2-927b-896dd8ec1689")
+	)
+	(wire
+		(pts
+			(xy 207.01 39.37) (xy 207.01 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0e07a0a-01d9-43e1-ad2e-34a74a214f48")
+	)
+	(wire
+		(pts
+			(xy 245.11 72.39) (xy 245.11 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f18abad0-06b0-45a7-bb42-5288ab32840e")
+	)
+	(wire
+		(pts
+			(xy 261.62 29.21) (xy 261.62 21.59)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "f1d1e972-a1dc-4fb3-903a-0534b309e57c")
+	)
+	(wire
+		(pts
+			(xy 109.22 113.03) (xy 142.24 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1db46bb-5146-4c82-a392-652a1799aa33")
+	)
+	(wire
+		(pts
+			(xy 123.19 180.34) (xy 123.19 173.99)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "f25fa587-67ea-414b-9cd0-3c42efa54ee7")
+	)
+	(wire
+		(pts
+			(xy 118.11 52.07) (xy 118.11 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "f32f0836-f032-4689-bb62-dc69281d801e")
+	)
+	(wire
+		(pts
+			(xy 264.16 88.9) (xy 264.16 54.61)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "f596c4b4-6763-4752-a26b-ab9334c0fc82")
+	)
+	(wire
+		(pts
+			(xy 226.06 88.9) (xy 232.41 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "f5ebb70f-7f23-45c7-a517-5e46d983de4f")
+	)
+	(wire
+		(pts
+			(xy 219.71 88.9) (xy 226.06 88.9)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "f6f80046-6826-4d3d-a22f-c29c69e66e0c")
+	)
+	(wire
+		(pts
+			(xy 167.64 133.35) (xy 173.99 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9c1bd3d-66aa-4b63-8abc-ed5d425ab632")
+	)
+	(wire
+		(pts
+			(xy 264.16 21.59) (xy 275.59 21.59)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "fa17b254-0564-4ab3-bfd2-b07a976abe64")
+	)
+	(wire
+		(pts
+			(xy 148.59 57.15) (xy 158.75 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fda5fa35-4d87-4ed4-8c19-6cc407506ce6")
+	)
+	(wire
+		(pts
+			(xy 148.59 113.03) (xy 154.94 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa63123-bf5e-475c-9cc4-4e7ef78b7b48")
+	)
+	(global_label "5V"
+		(shape bidirectional)
+		(at 275.59 21.59 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "0a8118f0-3067-4db4-b008-86858b80e771")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 281.9846 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape bidirectional)
+		(at 80.01 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 57 255 1)
+			)
+			(justify left)
+		)
+		(uuid "487ba860-53a7-44e0-9097-7777c2117743")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.41 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "12V"
+		(shape bidirectional)
+		(at 185.42 113.03 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 153 0 1)
+			)
+			(justify left)
+		)
+		(uuid "78abaeaf-842d-4e8e-a566-dce5eaedd02d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 191.8146 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape bidirectional)
+		(at 110.49 21.59 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 57 255 1)
+			)
+			(justify right)
+		)
+		(uuid "92985534-2673-4bdf-ab5d-9452dbd90a4e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.9787 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape bidirectional)
+		(at 20.32 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 57 255 1)
+			)
+			(justify right)
+		)
+		(uuid "c07546fc-8612-4fb0-9cfc-2f6fd601d265")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 11.8087 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CC0603KRX7R9BB104")
+		(at 62.23 118.11 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0213374c-a6a2-4eba-962e-f7568aec2b2a")
+		(property "Reference" "C16"
+			(at 66.802 115.824 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CC0603KRX7R9BB104"
+			(at 55.118 116.078 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 62.23 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 64.516 117.983 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 62.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 62.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100nF 50V X7R 0603"
+			(at 55.118 115.062 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc38eb93-af92-45c1-bfd5-d06c5963847b")
+		)
+		(pin "2"
+			(uuid "91be4c9a-b163-489b-bcef-51b2c4d7fa74")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL10B223KB8NNNC")
+		(at 135.89 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "03755b84-0893-48f1-b745-723070ad03bd")
+		(property "Reference" "C20"
+			(at 133.35 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL10B223KB8NNNC"
+			(at 133.858 162.306 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 146.05 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 135.763 171.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "22nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 135.89 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21122"
+			(at 135.89 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "22nF 50V X7R 0603"
+			(at 132.842 162.052 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83991fe0-077f-4801-9dd9-81c707ded3f9")
+		)
+		(pin "2"
+			(uuid "b509b465-6999-4d0b-8fee-7e8565d39838")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 39.37 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "09ab142a-b204-4fbf-9237-4ce5f07928fb")
+		(property "Reference" "#PWR02"
+			(at 39.37 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND_DIGITAL"
+			(at 39.37 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 39.37 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "87415c3b-b61e-4275-ab2b-ffa4bc812f11")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF1003T5E")
+		(at 173.99 125.73 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0f59c853-c3aa-499d-873b-407893363df3")
+		(property "Reference" "R14"
+			(at 171.196 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF1003T5E"
+			(at 177.546 125.476 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 163.83 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 174.117 128.016 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 173.99 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 173.99 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100kΩ 100mW 75V 0603"
+			(at 176.276 123.952 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7df58eec-5fd6-4dd0-b374-70b4506c4be4")
+		)
+		(pin "2"
+			(uuid "b23f961c-440a-4247-bd84-81377ea59f42")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FAE-RES:RS-0603-6K34 1/16W 0.5%")
+		(at 135.89 153.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "10203fa7-243e-4716-a0fe-59f2fe91f67a")
+		(property "Reference" "R12"
+			(at 133.985 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6.34k"
+			(at 133.858 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 157.48 248.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 348.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "CHIP. RES 6K34 0603 1/16W 0.5%"
+			(at 144.272 207.264 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Distributor" "M-754-RR0816P-6341D78H "
+			(at 136.144 209.042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RR0816P-6341-D-78H "
+			(at 157.48 648.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Pkg Type" "SMD"
+			(at 157.48 748.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Price Distributor Cad" ""
+			(at 136.144 167.386 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temp Range" "-°..+°"
+			(at 135.636 166.624 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Implementation" "FAE_LB"
+			(at 134.874 169.418 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature" ""
+			(at 135.89 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2a28b0b0-e4da-4441-958f-ebcd15573f6e")
+		)
+		(pin "1"
+			(uuid "ce0e59df-0431-4e24-ad96-7548184b383f")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CC0603KRX7R9BB104")
+		(at 152.4 26.67 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "121af38e-9ac4-4e83-9231-78f990849efe")
+		(property "Reference" "C13"
+			(at 156.972 24.384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CC0603KRX7R9BB104"
+			(at 145.288 24.638 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 152.4 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 154.686 26.543 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 152.4 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 152.4 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100nF 50V X7R 0603"
+			(at 145.288 23.622 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "040c5706-f2c2-4195-858e-b6c69d520cf9")
+		)
+		(pin "2"
+			(uuid "2afd364f-ac05-41cd-a717-791a82fb65a1")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL10A106MA8NRNC")
+		(at 124.46 46.99 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "13187703-0f94-4e6b-be57-aa59da3ff06a")
+		(property "Reference" "C10"
+			(at 122.174 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CL10A106MA8NRNC"
+			(at 121.158 59.182 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 114.3 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 124.587 44.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "10uF 25V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 124.46 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 124.46 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "10uF 25V X5R ±20% 0603 "
+			(at 122.174 55.626 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "376ffff7-3fd7-4415-b657-ce36e98b8e09")
+		)
+		(pin "1"
+			(uuid "01b99163-3d17-4d8a-94f1-46d7bda01e32")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL10A106MA8NRNC")
+		(at 34.29 138.43 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ddd45b8-6aa3-4adc-b80f-97ab03fb83f7")
+		(property "Reference" "C9"
+			(at 32.004 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CL10A106MA8NRNC"
+			(at 30.988 150.622 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 24.13 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 34.417 136.144 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "10uF 25V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 34.29 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 34.29 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "10uF 25V X5R ±20% 0603 "
+			(at 32.004 147.066 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c524d332-6e83-4852-85ea-479d96839dba")
+		)
+		(pin "1"
+			(uuid "35f07789-8ecc-4360-86ce-d2f47806fbaf")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL10A106MA8NRNC")
+		(at 118.11 46.99 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2077b55d-028e-485b-abf1-b18b0f6f0016")
+		(property "Reference" "C11"
+			(at 115.824 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CL10A106MA8NRNC"
+			(at 114.808 59.436 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 107.95 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 118.237 44.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "10uF 25V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 118.11 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 118.11 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "10uF 25V X5R ±20% 0603 "
+			(at 115.824 55.88 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a1dcc162-08bd-4429-bcdd-7c34ce06e61f")
+		)
+		(pin "1"
+			(uuid "529517e7-c504-445b-86ee-12de7248afb6")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL10A106MA8NRNC")
+		(at 116.84 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "28feb605-cb8b-41f9-b7bf-21719dddcd6d")
+		(property "Reference" "C18"
+			(at 114.3 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CL10A106MA8NRNC"
+			(at 114.554 156.972 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 127 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 116.713 171.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "10uF 25V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 116.84 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 116.84 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "10uF 25V X5R ±20% 0603 "
+			(at 113.284 160.02 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e5c1d390-7cad-4c46-b5de-2084f5378357")
+		)
+		(pin "1"
+			(uuid "68f9fb6b-2ff7-4dd5-80c0-f0d67d191bc6")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FAE-CONN:JST 2P- TMD - B2B-PH-K-S(LF)(SN)")
+		(at 33.02 30.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "2bb8acf6-6e11-4e67-a138-d1eafab628c8")
+		(property "Reference" "J1"
+			(at 30.48 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B2B-PH-K-S(LF)(SN)"
+			(at 30.48 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+			(at 54.61 125.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 225.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "CONN JACK R/A PCB 3.5X1.1MM"
+			(at 41.402 84.074 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Distributor" "M-306-B2BPHKSLFSNPP "
+			(at 33.274 85.852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "MPN" "B2B-PH-K-S(LF)(SN) "
+			(at 54.61 525.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Pkg Type" "THT"
+			(at 54.61 625.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Price Distributor Cad" "0,114"
+			(at 33.274 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temp Range" "-25°..+85°"
+			(at 33.02 37.592 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Implementation" "FAE_LB"
+			(at 33.02 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature" ""
+			(at 33.02 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a484fecc-c64b-4d32-8660-2eac21834ab4")
+		)
+		(pin "1"
+			(uuid "81136e3a-89dd-483f-8b2c-0978c50647a4")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL05B104KB54PNC")
+		(at 142.24 168.91 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ef026a0-9327-42f6-9094-305003631d13")
+		(property "Reference" "C21"
+			(at 145.034 172.974 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL05B104KB54PNC"
+			(at 138.938 162.306 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0402"
+			(at 132.08 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/15869.html"
+			(at 142.367 171.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 142.24 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 142.24 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100nF 50V X7R 0402"
+			(at 140.208 161.544 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa0c93a2-c54b-4d41-8c6e-e62cb51d5dae")
+		)
+		(pin "2"
+			(uuid "c9d7df45-b165-4455-a615-1b35ece90826")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL05B104KB54PNC")
+		(at 232.41 77.47 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "328c9344-b2e6-4378-bfae-5d4bd4b936b0")
+		(property "Reference" "C4"
+			(at 235.204 81.534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL05B104KB54PNC"
+			(at 229.108 70.866 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0402"
+			(at 222.25 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/15869.html"
+			(at 232.537 79.756 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 232.41 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 232.41 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100nF 50V X7R 0402"
+			(at 230.378 70.104 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "463a5e0f-998e-40e2-a2bd-040cd0ffa249")
+		)
+		(pin "2"
+			(uuid "cde16793-f05f-461b-b087-02325584619a")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:FRM121WJR050TM")
+		(at 256.54 21.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39d54d20-66e6-4860-b841-b2b856479244")
+		(property "Reference" "R16"
+			(at 256.54 18.796 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FRM121WJR050TM"
+			(at 264.668 17.78 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R1206"
+			(at 256.54 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/311874.html"
+			(at 254.254 21.463 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "1W 50mΩ Current Sense Resistor ±5% ±50ppm/℃ 1206 Current Sense Resistors / Shunt Resistors ROHS"
+			(at 256.54 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7419998"
+			(at 256.54 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "50mΩ 1W Shunt 1206"
+			(at 265.938 19.05 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "30cf343f-ddaa-464a-98c3-ad902368dfb4")
+		)
+		(pin "1"
+			(uuid "2af8adfb-2d22-4507-a9e8-f77e5735d450")
+		)
+		(instances
+			(project ""
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 27.94 186.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3c22aea3-0091-461f-9c6f-692f55ab6748")
+		(property "Reference" "#PWR01"
+			(at 27.94 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND_DIGITAL"
+			(at 27.94 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 27.94 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "789e3076-1be4-42d4-a05c-0f28ea3d5b90")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FAE-PWR:BUCK-BOOST - 3-36Vin - 0.8-22Vout - 4A  -TPS552872RYQR")
+		(at 179.07 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3eda5ba8-323f-42ed-bba4-e846527fc165")
+		(property "Reference" "U5"
+			(at 167.64 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS552872RYQR"
+			(at 173.99 18.415 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:VQFN-21_L5.0-W3.0-P0.50-TL"
+			(at 200.66 124.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 224.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "BUCK-BOOST - 3-36Vin, 0.8-22Vout, 4A, 2.2MHz"
+			(at 180.848 82.804 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Distributor" "M-595-TPS552872RYQR"
+			(at 168.656 86.614 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TPS630702RNMR"
+			(at 200.66 524.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Pkg Type" "SMD"
+			(at 200.66 624.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Price Distributor Cad" "4"
+			(at 178.054 85.344 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temp Range" "-40°..+125°"
+			(at 179.07 80.518 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Implementation" "FAE_LB"
+			(at 179.324 78.232 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature" ""
+			(at 179.07 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "15"
+			(uuid "cd4e8d37-bd90-4026-9a06-119cd60d857e")
+		)
+		(pin "8"
+			(uuid "335c9cf5-05a6-473d-b265-edca96420ba9")
+		)
+		(pin "10"
+			(uuid "7ab42740-3b1f-4651-af04-e5306fe004fc")
+		)
+		(pin "7"
+			(uuid "1ecdd29f-27ce-42b9-9852-0f4d409db4bc")
+		)
+		(pin "12"
+			(uuid "4977c78a-a375-456e-aed4-cf1c78c5e1e8")
+		)
+		(pin "13"
+			(uuid "9c1d3faf-fa77-484c-b9c0-48ab82883ed5")
+		)
+		(pin "17"
+			(uuid "8b7e3cc7-0c10-4b0b-a507-30a1381287ac")
+		)
+		(pin "2"
+			(uuid "affa46c4-e6b7-4393-afd4-edb53e64bf46")
+		)
+		(pin "11"
+			(uuid "a6f1181e-192d-4fa6-988b-cb5a0a4e7474")
+		)
+		(pin "14"
+			(uuid "036643ae-712b-44aa-8ac5-7c491c006896")
+		)
+		(pin "4"
+			(uuid "41433b70-daa2-4c76-b351-0403057a2a3e")
+		)
+		(pin "1"
+			(uuid "9d53dd0f-3c17-4509-9a5b-c1c19342f4bb")
+		)
+		(pin "19"
+			(uuid "612b8ac0-486a-489f-8bee-03e2b48c72c3")
+		)
+		(pin "18"
+			(uuid "2d22bcf5-5de1-423a-acd0-fc64b41a4c19")
+		)
+		(pin "6"
+			(uuid "e71d4a4f-7c8e-4154-a96e-7ed63426e5ce")
+		)
+		(pin "9"
+			(uuid "17108cfa-18c9-4fb8-812b-53d841e108ab")
+		)
+		(pin "16"
+			(uuid "842d53e0-3c8d-4a03-bece-f7fab8b3611f")
+		)
+		(pin "5"
+			(uuid "edbde1f6-d18b-4d56-8723-84402c06b0dd")
+		)
+		(pin "20"
+			(uuid "f2adddd2-d8ac-4be3-b793-cc51ee7ac72e")
+		)
+		(pin "21"
+			(uuid "fd60e2cf-0131-4ce8-8835-d81e1e8477fe")
+		)
+		(pin "3"
+			(uuid "9e3c5877-7677-47f9-806e-52a555992869")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL21A226MAYNNNE")
+		(at 148.59 168.91 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "40c1dc16-7890-4ce5-add9-671154b67fb3")
+		(property "Reference" "C22"
+			(at 151.384 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL21A226MAYNNNE"
+			(at 145.288 162.56 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0805"
+			(at 138.43 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/373011.html"
+			(at 148.717 171.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 148.59 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C602037"
+			(at 148.59 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "22uF 25V X5R 0805"
+			(at 146.304 162.306 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de287df2-78cb-4741-9574-54adcce83a5d")
+		)
+		(pin "2"
+			(uuid "d7bd581c-7d54-41fc-a3ee-67a104587129")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:FRM121WJR050TM")
+		(at 166.37 113.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "411cc6c2-7e9d-43c3-a411-56776cb69b30")
+		(property "Reference" "R5"
+			(at 166.37 110.236 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FRM121WJR050TM"
+			(at 174.498 109.22 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R1206"
+			(at 166.37 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/311874.html"
+			(at 164.084 112.903 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "1W 50mΩ Current Sense Resistor ±5% ±50ppm/℃ 1206 Current Sense Resistors / Shunt Resistors ROHS"
+			(at 166.37 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7419998"
+			(at 166.37 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "50mΩ 1W Shunt 1206"
+			(at 175.768 110.49 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1607e90a-1469-4f3a-8e58-909d3877dcaa")
+		)
+		(pin "1"
+			(uuid "3cb206a9-efe4-4b82-9bf7-e9ed0fa3cd46")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF1002T5E")
+		(at 135.89 33.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "541cad89-2b2b-46d8-8d72-726e08281ecc")
+		(property "Reference" "R6"
+			(at 133.604 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF1002T5E"
+			(at 137.922 32.766 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 125.73 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 136.017 30.734 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 135.89 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 135.89 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100mW 10kΩ 75V"
+			(at 138.938 32.766 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "308bca15-fdf1-4b5c-961d-aea5bac60fa7")
+		)
+		(pin "1"
+			(uuid "23890a67-eaff-4dd0-966c-b566baf7a781")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:XGL4020-102MEC")
+		(at 154.94 30.48 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "58b47dae-5f21-4418-8d12-db995a184be8")
+		(property "Reference" "L1"
+			(at 153.67 32.258 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XGL4020-102MEC"
+			(at 143.002 33.528 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:IND-SMD_L4.0-W4.0_XAL4030-332MEC"
+			(at 165.1 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cn.bing.com/search?q=datasheet: XAL4030-332MEC"
+			(at 145.288 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5357696"
+			(at 147.32 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "284037a5-6503-479a-aedf-e7da667add6a")
+		)
+		(pin "1"
+			(uuid "729e50b3-ce45-4cf8-ae5e-e740c39a36ab")
+		)
+		(instances
+			(project ""
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL10A106MA8NRNC")
+		(at 207.01 77.47 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "63dc8976-51ff-48a0-ae35-8999ae0e66c2")
+		(property "Reference" "C15"
+			(at 204.47 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CL10A106MA8NRNC"
+			(at 204.724 65.532 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 217.17 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 206.883 79.756 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "10uF 25V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 207.01 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 207.01 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "10uF 25V X5R ±20% 0603 "
+			(at 203.454 68.58 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e4200631-e753-458f-9a11-5fccd5754553")
+		)
+		(pin "1"
+			(uuid "614998dd-9a46-4046-abe7-448bb6c47f54")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL21A226MAYNNNE")
+		(at 154.94 168.91 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "65bcc7f7-b446-4193-8de7-e031a02e86cc")
+		(property "Reference" "C23"
+			(at 157.734 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL21A226MAYNNNE"
+			(at 151.638 162.56 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0805"
+			(at 144.78 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/373011.html"
+			(at 155.067 171.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 154.94 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C602037"
+			(at 154.94 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "22uF 25V X5R 0805"
+			(at 152.654 162.306 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfbe3f9f-2a8d-4c67-9488-90a02c38e254")
+		)
+		(pin "2"
+			(uuid "b325cb97-28d8-4e38-a8cf-9ad81c79c51d")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF9101T5E")
+		(at 66.04 172.72 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "685ef5a0-eb6f-4869-b2ff-a0a02f1019b0")
+		(property "Reference" "R10"
+			(at 63.246 172.974 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF9101T5E"
+			(at 64.008 164.846 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 76.2 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 65.913 175.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 75V 9.1kΩ Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 66.04 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23260"
+			(at 66.04 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "9.1kΩ 100mW 75V 0603"
+			(at 62.484 162.814 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1af0ef17-df8e-4340-a6f2-ea31ffdc2a98")
+		)
+		(pin "2"
+			(uuid "b1b7607c-3a48-4be1-97dd-2bfaa0b2b032")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL10B223KB8NNNC")
+		(at 226.06 77.47 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "713ad438-5c97-47f3-ad8a-ab4729d71c2e")
+		(property "Reference" "C6"
+			(at 223.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL10B223KB8NNNC"
+			(at 224.028 70.866 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 236.22 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 225.933 79.756 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "22nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 226.06 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21122"
+			(at 226.06 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "22nF 50V X7R 0603"
+			(at 223.012 70.612 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc1adabc-13e4-4eca-9116-0013732f52be")
+		)
+		(pin "2"
+			(uuid "ef6e9318-7a2f-45f2-82e7-9c80f900c951")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:1206L110/16NR")
+		(at 52.07 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "796e8c42-3f4c-4655-af42-8132b98f6b5a")
+		(property "Reference" "F1"
+			(at 51.054 23.876 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1206L110/16NR"
+			(at 51.308 26.416 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:F1206"
+			(at 52.07 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200518/C553934_4CFF0660EAE88BF7A646763F248900C5.pdf"
+			(at 32.512 36.576 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7542961"
+			(at 51.308 34.798 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c327a563-9898-4655-8c5d-9db1982b25b4")
+		)
+		(pin "2"
+			(uuid "6cda6553-21a7-4130-8ce8-33242505144e")
+		)
+		(instances
+			(project ""
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF1003T5E")
+		(at 264.16 34.29 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "882500b9-a975-4d78-9031-a0ec5c22e641")
+		(property "Reference" "R2"
+			(at 261.366 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF1003T5E"
+			(at 267.462 34.036 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 254 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 264.287 36.576 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 264.16 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 264.16 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100kΩ 100mW 75V 0603"
+			(at 266.446 32.512 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1543424c-3b92-495e-9939-5490bd98994d")
+		)
+		(pin "2"
+			(uuid "4fc98755-7ae9-4125-92a0-87242dc81fd1")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL21A226MAYNNNE")
+		(at 251.46 77.47 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "973a306d-1b86-415e-b6ac-6fccc7007934")
+		(property "Reference" "C3"
+			(at 254.254 81.534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL21A226MAYNNNE"
+			(at 248.158 70.866 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0805"
+			(at 241.3 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/373011.html"
+			(at 251.587 79.756 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 251.46 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C602037"
+			(at 251.46 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "22uF 25V X5R 0805"
+			(at 249.174 70.612 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c61b3ab-d968-42b2-b77e-14585c7329eb")
+		)
+		(pin "2"
+			(uuid "043bc85b-25a6-46ab-8bb8-487d669efffb")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0805W8F0000T5E")
+		(at 148.59 81.28 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9d4e58e7-0ae9-41b9-ab5f-6419ca0a8691")
+		(property "Reference" "R8"
+			(at 146.05 80.264 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0805W8F0000T5E"
+			(at 146.304 78.74 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0805"
+			(at 158.75 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/142685.html"
+			(at 148.463 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 0Ω 125mW 150V Thick Film Resistor ±1% ±800ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+			(at 148.59 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17477"
+			(at 148.59 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "0Ω 125mW 0805"
+			(at 145.034 73.914 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cceeb35e-33d1-46f8-844c-7216db371f51")
+		)
+		(pin "1"
+			(uuid "23f3ed91-af0a-427a-932c-0516b4154ad1")
+		)
+		(instances
+			(project ""
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CC0603KRX7R9BB104")
+		(at 40.64 138.43 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2c387dd-ff4a-4b92-a931-2b70da8dcbd0")
+		(property "Reference" "C12"
+			(at 38.354 133.858 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CC0603KRX7R9BB104"
+			(at 38.608 145.796 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 50.8 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 40.513 136.144 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 40.64 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 40.64 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100nF 50V X7R 0603"
+			(at 37.592 145.796 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b78dd5c6-68ce-4eb2-ace4-3330ccbad842")
+		)
+		(pin "2"
+			(uuid "fb0d675f-a946-46e2-8b7b-edcc1fb8f2ea")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:AC0402DR-0731K6L")
+		(at 264.16 49.53 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a41d7af8-a40f-4b17-9970-c8f39a9988dd")
+		(property "Reference" "R3"
+			(at 261.366 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AC0402DR-0731K6L"
+			(at 267.462 50.8 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0402"
+			(at 274.32 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/323315.html"
+			(at 264.033 51.816 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 31.6kΩ 50V 62.5mW Thick Film Resistor ±0.5% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 264.16 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C226708"
+			(at 264.16 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" " 31.6kΩ 50V 62.5mW 0402"
+			(at 266.446 49.784 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c7f0ef0b-761c-43cf-b390-846d29d2578d")
+		)
+		(pin "1"
+			(uuid "313ac2d9-9204-4ec5-abad-bcb1e10ba337")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF1002T5E")
+		(at 213.36 77.47 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a5500921-3318-44d8-97f0-d5ffa1395f45")
+		(property "Reference" "R7"
+			(at 210.82 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF1002T5E"
+			(at 210.82 70.866 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 223.52 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 213.233 79.756 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 213.36 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 213.36 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100mW 10kΩ 75V"
+			(at 209.804 70.866 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "23ca3ded-8609-469e-aab0-4b1efa13facf")
+		)
+		(pin "1"
+			(uuid "b58faca1-de6c-4a96-bbc6-95ea9754690e")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF1002T5E")
+		(at 45.72 124.46 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a80182da-c043-4bf0-9c94-4c9fb87c6168")
+		(property "Reference" "R1"
+			(at 43.434 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF1002T5E"
+			(at 47.752 124.206 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 35.56 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 45.847 122.174 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 45.72 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 45.72 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100mW 10kΩ 75V"
+			(at 48.768 124.206 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "424c97f8-93ed-45fa-a748-f39a1d4a91dc")
+		)
+		(pin "1"
+			(uuid "3cf14290-1d98-4807-b849-16d1808065dd")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 118.11 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a9e2ba36-ccbd-470d-9c65-f4e693e48f68")
+		(property "Reference" "#PWR03"
+			(at 118.11 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND_DIGITAL"
+			(at 118.11 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 118.11 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "082ee553-fd42-4628-9d53-6cb370fe59e2")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF1001T5E")
+		(at 173.99 142.24 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ae53bbf3-4019-440b-85aa-d00d574587da")
+		(property "Reference" "R17"
+			(at 171.45 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF1001T5E"
+			(at 177.8 142.24 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 184.15 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 173.863 144.526 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 173.99 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 173.99 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "1kΩ 75V 100mW 0603"
+			(at 176.276 142.24 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9e706781-704a-4506-a05c-4fc5bfd50d0f")
+		)
+		(pin "1"
+			(uuid "8511e24b-8d42-4ddc-a089-ae6e31eea2e8")
+		)
+		(instances
+			(project ""
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF1002T5E")
+		(at 173.99 157.48 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aefcfed0-3db6-4bde-9376-458605581d5f")
+		(property "Reference" "R13"
+			(at 171.45 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF1002T5E"
+			(at 177.292 157.48 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 184.15 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 173.863 159.766 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 173.99 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 173.99 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "10kΩ 75V 100mW 0603"
+			(at 176.022 157.226 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "940a7fb4-0e40-4665-8592-2c55998f86e6")
+		)
+		(pin "2"
+			(uuid "62243634-de93-44b6-ac5b-dbe1d6ab3ef1")
+		)
+		(instances
+			(project ""
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CC0603KRX7R9BB104")
+		(at 130.81 46.99 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b416f37b-0599-4c59-b650-cf66a19c579b")
+		(property "Reference" "C5"
+			(at 128.524 42.418 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CC0603KRX7R9BB104"
+			(at 128.778 54.356 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 140.97 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 130.683 44.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 130.81 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 130.81 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100nF 50V X7R 0603"
+			(at 127.762 54.356 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c57bdc4-f476-4084-9e44-77a498d1ed5a")
+		)
+		(pin "2"
+			(uuid "b4174c3c-3974-43e4-ae20-1224344c5c47")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:XGL4020-102MEC")
+		(at 64.77 121.92 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b6ea1bbc-c05d-4441-b07b-2f7c5eca3a13")
+		(property "Reference" "L2"
+			(at 63.5 123.698 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XGL4020-102MEC"
+			(at 52.832 124.968 90)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:IND-SMD_L4.0-W4.0_XAL4030-332MEC"
+			(at 74.93 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cn.bing.com/search?q=datasheet: XAL4030-332MEC"
+			(at 55.118 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5357696"
+			(at 57.15 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5f5e9c72-635a-45a1-91e0-bd2de74375c3")
+		)
+		(pin "1"
+			(uuid "020195f7-87db-49fe-8a72-b066103cb763")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "L2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:SMF5_0A_C151296")
+		(at 60.96 36.83 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bdae99cc-3720-46e6-88ad-c3a5e11b5340")
+		(property "Reference" "TVS1"
+			(at 64.77 35.0519 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMF5_0A_C151296"
+			(at 64.77 37.5919 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:SOD-123F_L2.8-W1.8-LS3.7-RD"
+			(at 50.8 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/60254.html"
+			(at 53.848 20.066 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C151296"
+			(at 55.88 36.322 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4796999e-98a9-4e98-9b69-229aea146a83")
+		)
+		(pin "1"
+			(uuid "c57c75cf-906a-4603-8614-0c7940de6e45")
+		)
+		(instances
+			(project ""
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "TVS1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL21A226MAYNNNE")
+		(at 238.76 77.47 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bf8b027d-553a-4405-a0ed-395c1b74a58c")
+		(property "Reference" "C1"
+			(at 241.554 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL21A226MAYNNNE"
+			(at 235.458 71.12 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0805"
+			(at 228.6 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/373011.html"
+			(at 238.887 79.756 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 238.76 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C602037"
+			(at 238.76 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "22uF 25V X5R 0805"
+			(at 236.474 70.866 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e201ec2f-3675-43e4-bc19-be9a348ab583")
+		)
+		(pin "2"
+			(uuid "01bc2b48-3e25-4590-b131-36e30a111bce")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL21A226MAYNNNE")
+		(at 245.11 77.47 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c029a06e-bcde-4e67-984c-79deaf182a0e")
+		(property "Reference" "C2"
+			(at 247.904 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL21A226MAYNNNE"
+			(at 241.808 71.12 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0805"
+			(at 234.95 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/373011.html"
+			(at 245.237 79.756 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 245.11 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C602037"
+			(at 245.11 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "22uF 25V X5R 0805"
+			(at 242.824 70.866 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "995a0e27-a836-4103-b847-ec25e2b81921")
+		)
+		(pin "2"
+			(uuid "640f25a5-bf74-4185-ad0e-b6996322bc08")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0805W8F0000T5E")
+		(at 58.42 172.72 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c8a5ccf8-041c-4f50-a5f4-9924c6003bab")
+		(property "Reference" "R9"
+			(at 55.88 171.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0805W8F0000T5E"
+			(at 56.134 170.18 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0805"
+			(at 68.58 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/142685.html"
+			(at 58.293 175.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 0Ω 125mW 150V Thick Film Resistor ±1% ±800ppm/℃ 0805 Chip Resistor - Surface Mount ROHS"
+			(at 58.42 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17477"
+			(at 58.42 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "0Ω 125mW 0805"
+			(at 54.864 165.354 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "05d93b09-76d0-4b1a-b9cd-68a110373ab1")
+		)
+		(pin "1"
+			(uuid "8f292a1d-bce7-49e7-b4a7-d00b7463922b")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF1002T5E")
+		(at 123.19 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cb56369b-e111-40df-a0d0-c94173e29f5b")
+		(property "Reference" "R11"
+			(at 120.65 173.736 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF1002T5E"
+			(at 120.65 162.306 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 133.35 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 123.063 171.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 123.19 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 123.19 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100mW 10kΩ 75V"
+			(at 119.634 162.306 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "eff42ef3-eba2-435e-baa1-a1fda1c23a3e")
+		)
+		(pin "1"
+			(uuid "c903fdd1-63d4-4f6a-8153-e78320a22f97")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL10A106MA8NRNC")
+		(at 27.94 138.43 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ce366177-5aaf-486c-b0b7-dc11487deb4c")
+		(property "Reference" "C8"
+			(at 25.654 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CL10A106MA8NRNC"
+			(at 24.638 150.876 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 17.78 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 28.067 136.144 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "10uF 25V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 27.94 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 27.94 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "10uF 25V X5R ±20% 0603 "
+			(at 25.654 147.32 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6fe40e59-4df4-4c89-ba51-31abb5a7c903")
+		)
+		(pin "1"
+			(uuid "2672c2d8-c58e-408e-a91c-4cdbac6ca70c")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CC0603KRX7R9BB104")
+		(at 152.4 39.37 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d1238f17-d6bb-4992-8387-1ad01a6bb9b2")
+		(property "Reference" "C14"
+			(at 157.226 40.894 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CC0603KRX7R9BB104"
+			(at 144.78 42.164 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 152.4 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 154.686 39.243 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 152.4 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 152.4 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100nF 50V X7R 0603"
+			(at 144.78 41.148 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aca99aa2-030e-4061-a533-bd7e0d29af22")
+		)
+		(pin "2"
+			(uuid "0481c952-ccd4-412a-8562-953c7f1180cc")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603WAF9101T5E")
+		(at 156.21 81.28 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d6e7eb88-8b18-448e-9cb4-2ce2a7634cb9")
+		(property "Reference" "R4"
+			(at 153.416 81.534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0603WAF9101T5E"
+			(at 154.178 73.406 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:R0603"
+			(at 166.37 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.in/datasheet/2/447/PYu_RT_1_to_0_01_RoHS_L_11-1669912.pdf"
+			(at 156.083 83.566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 75V 9.1kΩ Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 156.21 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23260"
+			(at 156.21 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "9.1kΩ 100mW 75V 0603"
+			(at 152.654 71.374 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72f69b2b-d2a0-4b21-b675-445e273a6bf5")
+		)
+		(pin "2"
+			(uuid "dea8770f-c5a1-4157-9a0e-5497b3c33f96")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CL21A226MAYNNNE")
+		(at 161.29 168.91 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d8e5533b-a4ae-4c07-a2ab-b5d6ca4004cd")
+		(property "Reference" "C24"
+			(at 164.084 172.974 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL21A226MAYNNNE"
+			(at 157.988 162.306 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0805"
+			(at 151.13 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/373011.html"
+			(at 161.417 171.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 161.29 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C602037"
+			(at 161.29 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "22uF 25V X5R 0805"
+			(at 159.004 162.052 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71cf618f-8f31-41b1-bafa-d64ac15bde01")
+		)
+		(pin "2"
+			(uuid "737259b9-2891-454f-abf2-819838c8b14f")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FAE-RES:RS-0603-6K34 1/16W 0.5%")
+		(at 226.06 58.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eed081c6-d8e2-4cfa-81ed-6dedab051eae")
+		(property "Reference" "R68"
+			(at 224.155 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6.34k"
+			(at 224.028 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 247.65 153.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 253.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "CHIP. RES 6K34 0603 1/16W 0.5%"
+			(at 234.442 112.014 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Distributor" "M-754-RR0816P-6341D78H "
+			(at 226.314 113.792 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RR0816P-6341-D-78H "
+			(at 247.65 553.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Pkg Type" "SMD"
+			(at 247.65 653.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Price Distributor Cad" ""
+			(at 226.314 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temp Range" "-°..+°"
+			(at 225.806 71.374 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Implementation" "FAE_LB"
+			(at 225.044 74.168 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature" ""
+			(at 226.06 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a00d4ffe-c8f0-49e6-bf30-8bb8233a1bea")
+		)
+		(pin "1"
+			(uuid "8c60d102-8fad-422c-9264-09599296a6a1")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "R68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:CC0603KRX7R9BB104")
+		(at 62.23 130.81 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ef9413eb-8de2-48c6-a665-1b1e4bc4c3b0")
+		(property "Reference" "C17"
+			(at 67.056 132.334 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CC0603KRX7R9BB104"
+			(at 54.61 133.604 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 62.23 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 64.516 130.683 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 62.23 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 62.23 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value_shown" "100nF 50V X7R 0603"
+			(at 54.61 132.588 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dadf9b41-8000-4b75-8b7c-358c9f882096")
+		)
+		(pin "2"
+			(uuid "68882924-a9ef-45b2-a2da-7671da3ba37e")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603CG331J500NT")
+		(at 129.54 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f0436ec2-34c8-4452-bd0f-a45b4a48dbcd")
+		(property "Reference" "C19"
+			(at 127 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0603CG331J500NT"
+			(at 127.508 156.21 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 139.7 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 129.413 171.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "330pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 129.54 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C190577"
+			(at 129.54 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Field6" "330pF 50V C0G 0603"
+			(at 126.238 160.782 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5cea396b-defe-4e01-90e0-b07234756380")
+		)
+		(pin "1"
+			(uuid "c1fae498-15fe-4495-9014-2e352c00e5f8")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ET_V6_JLC_Symbol:0603CG331J500NT")
+		(at 219.71 77.47 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fe2adc1e-8578-45be-8e10-bfda82dacdeb")
+		(property "Reference" "C7"
+			(at 217.17 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0603CG331J500NT"
+			(at 217.678 64.77 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:C0603"
+			(at 229.87 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/362304.html"
+			(at 219.583 79.756 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "330pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 219.71 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C190577"
+			(at 219.71 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Field6" "330pF 50V C0G 0603"
+			(at 216.408 69.342 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1fed1be5-7c6e-4310-844e-4d03399b66e3")
+		)
+		(pin "1"
+			(uuid "298b2ef6-1761-4611-a0ab-5b0e5193bae6")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FAE-PWR:BUCK-BOOST - 3-36Vin - 0.8-22Vout - 4A  -TPS552872RYQR")
+		(at 88.9 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fe7b5bd8-2916-42cf-bc17-9337a1ca7b59")
+		(property "Reference" "U1"
+			(at 77.47 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS552872RYQR"
+			(at 83.82 109.855 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ET_V6_JLC_Footprint:VQFN-21_L5.0-W3.0-P0.50-TL"
+			(at 110.49 215.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 315.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "BUCK-BOOST - 3-36Vin, 0.8-22Vout, 4A, 2.2MHz"
+			(at 90.678 174.244 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Distributor" "M-595-TPS552872RYQR"
+			(at 78.486 178.054 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TPS630702RNMR"
+			(at 110.49 615.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Pkg Type" "SMD"
+			(at 110.49 715.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Price Distributor Cad" "4"
+			(at 87.884 176.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temp Range" "-40°..+125°"
+			(at 88.9 171.958 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Implementation" "FAE_LB"
+			(at 89.154 169.672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature" ""
+			(at 88.9 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "15"
+			(uuid "858cbe46-78ad-4b1c-be7f-62cbe87297c7")
+		)
+		(pin "8"
+			(uuid "221e4d6f-a107-4f17-8f42-024e109a6c76")
+		)
+		(pin "10"
+			(uuid "272509a1-d117-45ca-89a2-6652d3247036")
+		)
+		(pin "7"
+			(uuid "0a4cfbcd-d666-40ef-8fa6-fc8ac8d99f8f")
+		)
+		(pin "12"
+			(uuid "639961dd-b218-4ecb-b942-4d76f43023fc")
+		)
+		(pin "13"
+			(uuid "6515cbf4-1e7a-454d-868e-4da1239f6080")
+		)
+		(pin "17"
+			(uuid "553cbd55-cb12-457c-b8f8-39be0ee90fef")
+		)
+		(pin "2"
+			(uuid "9e2d9237-4329-49c9-af92-35d48566169e")
+		)
+		(pin "11"
+			(uuid "d61082e5-d3dd-40e9-8698-8b762f0bc137")
+		)
+		(pin "14"
+			(uuid "af67dd69-2978-4c76-83a6-b084f1143f5d")
+		)
+		(pin "4"
+			(uuid "59c144ed-4f08-4de0-9b9d-d8d2676e7e18")
+		)
+		(pin "1"
+			(uuid "d926a976-c135-42e6-a254-0685de23f115")
+		)
+		(pin "19"
+			(uuid "d49380ec-5c9c-422c-b7b7-93409f8dd849")
+		)
+		(pin "18"
+			(uuid "60bca7db-2274-4444-9d69-9cddcd343f64")
+		)
+		(pin "6"
+			(uuid "a233111e-94be-44d5-bac4-efc56011eb4f")
+		)
+		(pin "9"
+			(uuid "98078e4b-693d-4902-ac5d-8f0285bee18d")
+		)
+		(pin "16"
+			(uuid "39f675d2-e9a6-4855-89b3-757fd7bde405")
+		)
+		(pin "5"
+			(uuid "5dd855d8-fb43-499a-aff4-a3ddd7c48f3b")
+		)
+		(pin "20"
+			(uuid "28fd56fe-661f-46c5-b491-11946a525194")
+		)
+		(pin "21"
+			(uuid "63b50825-395c-4804-b2c5-db08717cc726")
+		)
+		(pin "3"
+			(uuid "61a39fbf-009e-4c22-a3b8-e2b5ab6a92e6")
+		)
+		(instances
+			(project "ET_V6"
+				(path "/da566f08-bdb1-4a08-9cd7-9e4510884ef3/b014e089-e2e6-40dc-9d8d-01bd04d14814"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

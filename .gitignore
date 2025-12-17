@@ -1,0 +1,9 @@
+# Exclude export files and backups
+Exports/
+ET_V6-backups/
+Arduino Code/Receiver_Sketch_24_11
+_autosave-ET_V6.kicad_prl
+_autosave-Overview.kicad_sch
+ET_V6.step
+NRF24l01_with_antenna v1.step
+SolidWorks File/V2
