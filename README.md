@@ -1,6 +1,6 @@
 ## About the project
 
-This Repo contains the files to re-use old photo-electric sensors to create a very responsive and accurate timing gate system close to Brower's or other commercial products. The goal of this project was to create a product that is easy to use and creates accurate timings for a Track&Field application, where very milisecond counts. Further documentation and photos can be found on florianvanderdussen.nl.
+This Repo contains the files to re-use old photo-electric sensors to create a very responsive and accurate timing gate system close to Brower's or other commercial products. The goal of this project was to create a product that is easy to use and creates accurate timings for a Track&Field application, where very milisecond counts. Further documentation and photos can be found on [florianvanderdussen.nl](https://florianvanderdussen.nl).
 
 This version consists of the following items for 2 gates (start+finish):
 ## Bill of Materials
