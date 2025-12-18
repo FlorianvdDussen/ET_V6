@@ -18,13 +18,13 @@ This version consists of the following items for 2 gates (start+finish):
 - 4x TPS552872RYQR Buck Converter (U1, U5)
 - 2x AP2112K-3.3 Voltage Regulator (U2)
 
-### Connectors
+#### Connectors
 - 2x JST B2B-PH-K 2-pin connector (J1) - Power Input
 - 2x JST B3B-PH-K 3-pin connector (J2)
 - 2x JST B4B-PH-K 4-pin connector (J4)
 - 2x 2x4 Pin Socket (J3)
 
-### Capacitors
+#### Capacitors
 - 16x 100nF 0603 (C26, C17, C27, C12, C16, C13, C5, C14)
 - 12x 22µF 0805 (C23, C24, C22, C2, C1, C3)
 - 12x 10µF 0603 (C8, C9, C18, C11, C15, C10)
@@ -34,7 +34,7 @@ This version consists of the following items for 2 gates (start+finish):
 - 4x 330pF 0603 (C19, C7)
 - 2x 100µF Tantalum (C29)
 
-### Resistors
+#### Resistors
 - 10x 10kΩ 0603 (R11, R1, R13, R6, R7)
 - 6x 100kΩ 0603 (R14, R19, R2)
 - 6x 910Ω 0603 (R10, R20, R4)
@@ -46,10 +46,10 @@ This version consists of the following items for 2 gates (start+finish):
 - 2x 3.6kΩ 0603 (R15)
 - 2x 31.6kΩ 0402 (R3)
 
-### Inductors
+#### Inductors
 - 4x XGL4020-102MEC 1mH (L2, L1)
 - 2x BLM18EG601SH1D Ferrite Bead (L3)
 
-### Protection
+#### Protection
 - 2x 1206L110/16NR Fuse (F1)
 - 2x SMF5.0A TVS Diode (TVS1)
